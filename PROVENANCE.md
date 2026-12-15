@@ -1,7 +1,7 @@
 # Export provenance
 
 - Public repository: `https://github.com/tavisrudd/sym5-griffiths-level3`
-- Exported-content SHA-256: `0ecdcb24377f4cd52b1f4d59aabbe03ac06b64be83a411879ad5e3332da6e67e`
+- Exported-content SHA-256: `ddd4c3290b72eb745edd7a3bfd42a33ce6fb3d35b6eae9cee12102fb26993bd6`
 - Export method: deterministic, content-addressed source materialization.
 - File hashes are recorded in `export-manifest.json`; the public Git commit is the repository's own `git rev-parse HEAD`.
 - Private source-authority and exporter-registry identifiers are deliberately not part of this public provenance record.
